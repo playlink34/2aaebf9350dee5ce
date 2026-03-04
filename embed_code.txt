@@ -1,0 +1,8 @@
+Video URL:
+https://playlink34.github.io/player/?list=https://raw.githubusercontent.com/playlink34/2aaebf9350dee5ce/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://playlink34.github.io/player/?list=https://raw.githubusercontent.com/playlink34/2aaebf9350dee5ce/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/021e6c7a4bc8221c1d1c66b17d42c699.ass
